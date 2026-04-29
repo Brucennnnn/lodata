@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"npm install @crxjs/vite-plugin@2.0.0 --save-dev 2>&1 && npm run build 2>&1\",\"timeout\":120000,\"description\":\"Upgrade crxjs to stable 2.0.0 and build\"}",
+  "error": "Exit code 1\n\nadded 2 packages, changed 1 package, and audited 181 packages in 5s\n\n42 packages are looking for funding\n  run `npm fund` for details\n\n4 vulnerabilities (2 moderate, 2 high)\n\nTo address all issues (including breaking changes), run:\n  npm audit fix --force\n\nRun `npm audit` for details.\n\n> lodata@0.1.0 build\n> vite build\n\n\u001b[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.\u001b[39m\nvite v5.4.21...",
+  "timestamp": "2026-04-29T05:13:37.356Z",
+  "retry_count": 1
+}

@@ -1,0 +1,57 @@
+{
+  "../../../../../../@crx/manifest": {
+    "file": "assets/crx-manifest.js-xV8Y21Gg.js",
+    "name": "crx-manifest.js",
+    "src": "../../../../../../@crx/manifest",
+    "isEntry": true
+  },
+  "_index-!~{007}~.js": {
+    "file": "assets/index-hlyJHOgx.css",
+    "src": "_index-!~{007}~.js"
+  },
+  "_index-BFYszj1h.js": {
+    "file": "assets/index-BFYszj1h.js",
+    "name": "index",
+    "css": [
+      "assets/index-hlyJHOgx.css"
+    ]
+  },
+  "_storage-DexXnOzh.js": {
+    "file": "assets/storage-DexXnOzh.js",
+    "name": "storage"
+  },
+  "src/background/service-worker.ts": {
+    "file": "assets/service-worker.ts-CApnxKoW.js",
+    "name": "service-worker.ts",
+    "src": "src/background/service-worker.ts",
+    "isEntry": true,
+    "imports": [
+      "_storage-DexXnOzh.js"
+    ]
+  },
+  "src/content/index.ts": {
+    "file": "assets/index.ts-CVGRSV_R.js",
+    "name": "index.ts",
+    "src": "src/content/index.ts",
+    "isEntry": true
+  },
+  "src/popup/index.html": {
+    "file": "assets/index.html-tEdwWi2y.js",
+    "name": "index.html",
+    "src": "src/popup/index.html",
+    "isEntry": true,
+    "imports": [
+      "_index-BFYszj1h.js"
+    ]
+  },
+  "src/sidepanel/index.html": {
+    "file": "assets/index.html-C2rUcSHQ.js",
+    "name": "index.html",
+    "src": "src/sidepanel/index.html",
+    "isEntry": true,
+    "imports": [
+      "_index-BFYszj1h.js",
+      "_storage-DexXnOzh.js"
+    ]
+  }
+}
